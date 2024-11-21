@@ -12,6 +12,8 @@ Translation management for your Laravel application.
 </div>
 
 ------
+## This is fork of joedixon/laravel-translation.
+## The original author is Joe Dixon.
 
 ## About Laravel Translation
 
