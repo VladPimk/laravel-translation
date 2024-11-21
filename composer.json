@@ -1,6 +1,6 @@
 {
     "name": "vladpimk/laravel-translation",
-    "description": "A tool for managing all of your Laravel translations",
+    "description": "Fork of joedixon/laravel-translation",
     "type": "library",
     "license": "MIT",
     "authors": [
