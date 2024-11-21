@@ -1,6 +1,6 @@
 {
     "name": "vladpimk/laravel-translation-pimk",
-    "description": "Fork of joedixon/laravel-translation. \n Added support for the illuminate/support package version 11.0 to enable compatibility with Laravel 11.\nThe version has not been fully tested",
+    "description": "Fork of joedixon/laravel-translation. Added support for the illuminate/support package version 11.0 to enable compatibility with Laravel 11. The version has not been fully tested",
     "type": "library",
     "license": "MIT",
     "authors": [
